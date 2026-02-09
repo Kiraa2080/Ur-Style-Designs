@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>UrStyle Designs</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: black;
+            color: white;
+        }
+
+        header {
+            background-color: black;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px solid red;
+        }
+
+        /* LOGO */
+        .logo {
+            background-color: black;
+            padding: 20px;
+            display: inline-block;
+        }
+
+        .logo img {
+            width: 120px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .logo h1 {
+            color: yellow;
+            margin: 10px 0 0 0;
+        }
+
+        nav {
+            background-color: red;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 30px;
+            background-color: #111;
+        }
+
+        h2 {
+            color: yellow;
+        }
+
+        .services {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            background-color: white;
+            color: black;
+            padding: 20px;
+            width: 250px;
+            border-left: 5px solid red;
+        }
+
+        footer {
+            background-color: black;
+            text-align: center;
+            padding: 15px;
+            border-top: 3px solid red;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="UrStyle.logo.png" alt="Logo de UrStyle Designs">
+            <h1>UrStyle Designs</h1>
+        </div>
+        <p>Personalización de ropa de segunda mano</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Sobre Nosotros</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <section>
+        <h2>¿Quiénes somos?</h2>
+        <p>
+            En <strong>UrStyle Designs</strong> nos dedicamos a la personalización de ropa de segunda mano,
+            dándole una nueva vida a cada prenda mediante diseño creativo y técnicas modernas.
+        </p>
+    </section>
+
+    <section>
+        <h2>Nuestros servicios</h2>
+        <div class="services">
+            <div class="service-box">
+                <h3>Impresión DTF</h3>
+                <p>
+                    Aplicamos impresión DTF para lograr diseños duraderos, con colores intensos
+                    y gran calidad sobre diferentes tipos de tela.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <h3>Pintura a mano</h3>
+                <p>
+                    Diseños únicos pintados a mano, ideales para quienes buscan una prenda
+                    exclusiva y totalmente personalizada.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Moda sostenible</h2>
+        <p>
+            Apostamos por la reutilización de ropa para reducir el impacto ambiental,
+            promoviendo una moda responsable, creativa y con estilo propio.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 UrStyle Designs – Proyecto escolar</p>
+    </footer>
+
+</body>
+</html>
